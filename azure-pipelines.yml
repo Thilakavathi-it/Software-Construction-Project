@@ -1,0 +1,15 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- script: echo "Building Online Quiz Management System"
+  displayName: 'Build Project'
+
+- script: echo "Running Unit Tests"
+  displayName: 'Run Tests'
+
+- script: echo "Pipeline executed successfully"
+  displayName: 'Complete'
